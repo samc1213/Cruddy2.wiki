@@ -12,15 +12,16 @@ Original creator of the _WebApp_ with full permissions.
 Person who consumes an Administrator's _WebApp_.
 
 ## Thing
-Usually, but not always, something in the real world that a User wants to represent in Cruddy2.   
+Usually, but not always, something in the real world that a _User_ wants to represent in Cruddy2.   
 _Ex: Car_
 
 ## ThingAttribute
-Characteristics/fields of a Thing.    
+Characteristics/fields of a _Thing_.    
 _Ex: Color, make, year, model, userthatowns_
 
 ## ThingInstance
-Instance of a Thing.    
+Instance of a _Thing_.    
 _Ex: Johnny's 2002 Corolla_
 
+## WebApp
 
