@@ -5,7 +5,7 @@ Welcome to the Cruddy2 wiki!
 ## User
 Person who uses Cruddy2 to build _WebApp_s.
 
-* Administrator
+* **Administrator**
 Original creator of the _WebApp_ with full permissions.
 
 ## Viewer
