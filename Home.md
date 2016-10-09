@@ -3,10 +3,12 @@ Welcome to the Cruddy2 wiki!
 # Nomenclature
 
 ## User
-Person who uses Cruddy2 to build sites.
+Person who uses Cruddy2 to build _WebApp_s.
 
-### Administrator
+* Administrator
 Original creator of the _WebApp_ with full permissions.
 
 ## Viewer
 Person who consumes an Administrator's _WebApp_.
+
+## 
