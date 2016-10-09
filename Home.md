@@ -1,3 +1,12 @@
 Welcome to the Cruddy2 wiki!
 
-# Hi
+# Nomenclature
+
+## User
+Person who uses Cruddy2 to build sites.
+
+### Administrator
+Original creator of the _WebApp_ with full permissions.
+
+## Viewer
+Person who consumes an Administrator's _WebApp_.
