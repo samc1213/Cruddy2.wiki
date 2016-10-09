@@ -23,5 +23,9 @@ _Ex: Color, make, year, model, userthatowns_
 Instance of a _Thing_.    
 _Ex: Johnny's 2002 Corolla_
 
+## ThingInstanceAttribute
+Instance of a _ThingAttribute_.    
+_Ex: red, Toyota, 2002, Corolla, Johnny_
+
 ## WebApp
 Encapsulates everything about an _Administrator's_ app
