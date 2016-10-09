@@ -24,4 +24,4 @@ Instance of a _Thing_.
 _Ex: Johnny's 2002 Corolla_
 
 ## WebApp
-
+Encapsulates everything about an _Administrator's_ app
