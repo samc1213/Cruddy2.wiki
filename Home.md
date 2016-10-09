@@ -16,7 +16,7 @@ Usually, but not always, something in the real world that a User wants to repres
 _Ex: Car_
 
 ## ThingAttribute
-Characteristics/fields of a Thing.
+Characteristics/fields of a Thing.    
 _Ex: Color, make, year, model, userthatowns_
 
 ## ThingInstance
