@@ -15,5 +15,12 @@ Person who consumes an Administrator's _WebApp_.
 Usually, but not always, something in the real world that a User wants to represent in Cruddy2.   
 _Ex: Car_
 
+## ThingAttribute
+Characteristics/fields of a Thing.
+_Ex: Color, make, year, model, userthatowns_
+
 ## ThingInstance
-Instance of a Thing.
+Instance of a Thing.    
+_Ex: Johnny's 2002 Corolla_
+
+
